@@ -1,0 +1,7 @@
+.env
+myenv/
+_pycache_/
+*.pyc
+*.db
+*.db-shm
+*.db-wal
